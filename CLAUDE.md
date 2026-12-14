@@ -13,6 +13,11 @@ SNS投稿用の画像置き場と、毎週の投稿作業の手順書です。
 **重要：Instagram の `17841451578436339`（nichiwamate1216）は本業の会社アカウント。絶対に投稿しないこと。**
 投稿前に必ず account id が上の表と一致しているか確認する。
 
+**Instagram の投稿には必ず「AI情報」ラベルをつける**（オーナーの指示・2026-12-14〜）。
+`create_carousel_post` / `create_image_post` / `create_video_post` の params に `"is_ai_generated": true` を入れる。
+このラベルは投稿を作るときにしかつけられない（あとから足せない）ので、`send_later` の予約メッセージにも必ず書いておく。
+Threads には同じ機能がないので、Threads はそのままでよい。
+
 ## 毎週の流れ
 1. **金曜 朝9時**：Claude が下書き（画像＋Instagram文＋Threads文）を作り、オーナーに送る。
 2. オーナーが「OK」または修正を返す。**OKをもらうまで投稿しない。**
